@@ -119,6 +119,10 @@ nav {
 .product-card.indigo .card-visual { background:linear-gradient(135deg,#172c66,#8062b5); }
 .product-card.green .card-visual { background:linear-gradient(135deg,#19a76d,#38d0b3); }
 
+.product-card.violet .card-visual { background:linear-gradient(135deg,#5934b8,#b96bd9); }
+.product-card.slate .card-visual { background:linear-gradient(135deg,#12344d,#3aa99e); }
+
+
 .icon-wrap {
   position:relative;
   z-index:2;
@@ -189,6 +193,10 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 .product-top.cyan { background:linear-gradient(135deg,#00568e,#15a6d5,#f2c653); }
 .product-top.indigo { background:linear-gradient(135deg,#122653,#64458f,#df8564); }
 .product-top.green { background:linear-gradient(135deg,#0a6c93,#13c9a3,#6bd16c); }
+
+.product-top.violet { background:linear-gradient(135deg,#3b247f,#7b4fc6,#d17acb); }
+.product-top.slate { background:linear-gradient(135deg,#0c2638,#176b70,#48b7a4); }
+
 .back-btn {
   appearance:none;
   border:1px solid #ffffff70;
@@ -283,6 +291,100 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 .store-badge small { display:block; font-size:10px; letter-spacing:.08em; text-transform:uppercase; opacity:.8; }
 .store-badge strong { display:block; font-size:18px; line-height:1.1; }
 
+.legal-links {
+  margin-top:34px;
+  padding-top:24px;
+  border-top:1px solid #dfe7f1;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+}
+.legal-links strong { color:var(--navy); margin-right:2px; }
+.legal-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 15px;
+  border:1px solid #d7e1ec;
+  border-radius:999px;
+  background:#f6f9fc;
+  color:#24415f;
+  font-weight:750;
+  transition:.18s ease;
+}
+.legal-link:hover { color:var(--blue); border-color:#9fc8ee; transform:translateY(-1px); }
+
+.asset-fallback {
+  display:none;
+  width:100%;
+  height:100%;
+  place-items:center;
+  background:linear-gradient(135deg,#eef5fb,#dbe8f5);
+  color:#18324f;
+}
+.feature-slot { margin-top:24px; }
+.feature-placeholder {
+  min-height:260px;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:30px;
+  border:2px dashed #cfdbe8;
+  border-radius:22px;
+  background:#f5f8fb;
+  color:#718198;
+  font-weight:700;
+}
+.screenshot-slot {
+  position:relative;
+  flex:0 0 250px;
+  height:520px;
+  border-radius:18px;
+  overflow:hidden;
+  background:#f6f8fb;
+  border:2px dashed #d5e0eb;
+  box-shadow:0 12px 30px #071b3914;
+  scroll-snap-align:start;
+}
+.screenshot-slot img {
+  width:100%;
+  height:100%;
+  max-width:none;
+  object-fit:contain;
+  border-radius:0;
+  box-shadow:none;
+  background:#f6f8fb;
+}
+.slot-placeholder {
+  display:none;
+  position:absolute;
+  inset:0;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:6px;
+  text-align:center;
+  padding:20px;
+  color:#6f8198;
+  font-weight:800;
+}
+.slot-placeholder small {
+  font-size:12px;
+  font-weight:650;
+  color:#93a1b3;
+  word-break:break-all;
+}
+.future-links {
+  margin-top:30px;
+  padding:18px 20px;
+  border-radius:16px;
+  background:#f5f8fb;
+  color:#687a91;
+}
+
+
 @media (max-width:850px) {
   .grid { grid-template-columns:1fr 1fr; }
   .navlinks { display:none; }
@@ -311,6 +413,7 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
   .product-top { padding:28px 18px 48px; }
   .product-content { padding:34px 16px 60px; }
   .gallery img { height:430px; }
+  .screenshot-slot { height:430px; flex-basis:210px; }
   .product-head h1 { font-size:44px; }
 }
 </style>
@@ -338,10 +441,18 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <div class="card-copy"><small>Match 3 • Released</small><h3>Cute Birds</h3><p>A colourful match-three game from the Compass Devs catalogue.</p><b>Explore project →</b></div>
 </article><article class="product-card gold" data-product="roadroller" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="Road Roller icon" src="assets/images/Road-roller-icon.png"/></div></div>
-<div class="card-copy"><small>3D action • Prototype</small><h3>Road Roller</h3><p>A working mobile 3D prototype driven by device motion sensors.</p><b>Explore project →</b></div>
+<div class="card-copy"><small>3D racing • Released</small><h3>Road Roller</h3><p>A tilt-controlled 3D racer built around floating tracks, time trials and motion-driven handling.</p><b>Explore project →</b></div>
 </article><article class="product-card orange" data-product="jumpzy" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="Wacky Jump icon" src="assets/images/jumpzy-icon.png"/></div></div>
-<div class="card-copy"><small>Arcade • Prototype</small><h3>Wacky Jump</h3><p>A vertical action prototype with completed mechanics and sample levels.</p><b>Explore project →</b></div>
+<div class="card-copy"><small>Arcade • Released</small><h3>Wacky Jump</h3><p>A vertical arcade game with tilt movement, tap jumps, characters, levels and endless play.</p><b>Explore project →</b></div>
+
+</article><article class="product-card violet" data-product="arrivio" tabindex="0">
+<div class="card-visual"><div class="icon-wrap"><img alt="Arrivio icon" src="assets/images/arrivio-icon.png" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"/><div class="fallback asset-fallback">A</div></div></div>
+<div class="card-copy"><small>Puzzle • In development</small><h3>Arrivio</h3><p>An order-based arrow puzzle built around timing, gates, keys, portals and increasingly strategic levels.</p><b>Explore project →</b></div>
+
+</article><article class="product-card slate" data-product="tiltarium" tabindex="0">
+<div class="card-visual"><div class="icon-wrap"><img alt="Tiltarium icon" src="assets/images/tiltarium-icon.png" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"/><div class="fallback asset-fallback">T</div></div></div>
+<div class="card-copy"><small>Tilt puzzle • In development</small><h3>Tiltarium</h3><p>A tactile tilt-ball puzzle focused on responsive controls, physical boards, ramps, holes and themed worlds.</p><b>Explore project →</b></div>
 </article><article class="product-card teal" data-product="tidelive" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="TideLive World icon" src="assets/images/tidelive-world-icon.png"/></div></div>
 <div class="card-copy"><small>Marine • Project tool</small><h3>TideLive World</h3><p>Live tide-gauge information and tidal predictions delivered from a backend to mobile devices.</p><b>Explore project →</b></div>
@@ -359,7 +470,7 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <section class="about" id="about"><div class="section about-inner"><div><div class="eyebrow">About Compass Devs</div><h2>Independent. Curious. Always Building.</h2><div class="about-copy">
 <p class="lead">Compass Devs is an independent development studio creating games and apps for curious minds. From relaxing puzzles to practical tools, the goal is simple: build digital experiences that add a little more adventure, knowledge and enjoyment to everyday life.</p>
 <p>Compass Devs began as a three-person idea around the first version of Rombicapo. The original iOS game reached working phones but never reached the App Store. Years later, the project was revived independently, rebuilt with Godot and eventually brought to both Android and iOS.</p>
-<p>That release became the spark for more experiments: from 3D prototypes such as Road Roller and Jumpzy, to Cute Birds and practical marine tools born from engineering work. Over time the catalogue also expanded into other ideas, including tide utilities and AI-powered tools.</p>
+<p>That release became the spark for more experiments: from 3D projects such as Road Roller and Wacky Jump, to Cute Birds, Arrivio, Tiltarium and practical marine tools born from engineering work. Over time the catalogue also expanded into other ideas, including tide utilities and AI-powered tools.</p>
 <p>Today Compass Devs is an independent one-person studio, developed alongside a full-time engineering career and family life. Some projects are current, others belong to earlier generations of the portfolio, but together they document a continuing process of learning, experimenting and building.</p>
 <p>The common thread has stayed the same: learn by building, solve a real need when one appears, and turn ideas worth exploring into working software. The technology and visual style continue to evolve, while the Compass Devs identity remains centered on exploration, practical creativity and independent development.</p>
 </div></div><img alt="Compass Devs developer" src="assets/images/developer-photo.jpg"/></div></section>
@@ -374,6 +485,10 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 </a>
 <a class="support-card" href="legal/privacy.html">
 <h3>Privacy</h3><p>Compass Devs and product-specific privacy information →</p>
+</a>
+
+<a class="support-card" href="legal/terms.html">
+<h3>Terms &amp; Conditions</h3><p>Website terms and product-specific terms for Compass Devs games and apps →</p>
 </a>
 <a class="support-card" href="mailto:compassdevs@gmail.com?subject=Compass%20Devs%20Support">
 <h3>Product Help</h3><p>Tell us which game or app you need help with →</p>
@@ -406,6 +521,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="Tile Squared screenshot 7" loading="lazy" src="assets/images/tilesquared-screen-07.png"/>
 <img alt="Tile Squared screenshot 8" loading="lazy" src="assets/images/tilesquared-screen-08.png"/>
 </div>
+
+<div class="legal-links" aria-label="Tile Squared legal information"><strong>Legal</strong><a class="legal-link" href="legal/tile-squared/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/tile-squared/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="rombicapo" id="product-rombicapo">
 <div class="product-top blue">
@@ -432,7 +549,9 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 </div>
 <h2>Videos</h2><div class="videos"><div class="video"><h3>Rombicapo 2.0 Promo</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/6pn0pOi6wvk" title="Rombicapo 2.0 Promo"></iframe></div><div class="video"><h3>Rombicapo 2.0 Gameplay</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/8LxzAgEfLqY" title="Rombicapo 2.0 Gameplay"></iframe></div></div>
 </div>
-<div class="store-downloads"><h2>Download</h2><p>Rombicapo is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div></div>
+<div class="store-downloads"><h2>Download</h2><p>Rombicapo is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+<div class="legal-links" aria-label="Rombicapo legal information"><strong>Legal</strong><a class="legal-link" href="legal/rombicapo/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/rombicapo/terms.html">Terms &amp; Conditions</a></div>
+</div>
 </section><section class="product-view" data-view="cutebirds" id="product-cutebirds">
 <div class="product-top sky">
 <button class="back-btn" type="button">← Back to Games &amp; Apps</button>
@@ -452,27 +571,107 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 </div>
 <h2>Screenshots</h2>
 <div class="gallery"><img alt="Cute Birds screenshot 1" src="assets/images/cute-birds-screen-01.png"/><img alt="Cute Birds screenshot 2" src="assets/images/cute-birds-screen-02.png"/><img alt="Cute Birds screenshot 3" src="assets/images/cute-birds-screen-03.png"/><img alt="Cute Birds screenshot 4" src="assets/images/cute-birds-screen-04.png"/><img alt="Cute Birds screenshot 5" src="assets/images/cute-birds-screen-05.png"/><img alt="Cute Birds screenshot 6" src="assets/images/cute-birds-screen-06.png"/></div>
-<div class="store-downloads"><h2>Download</h2><p>Cute Birds is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div></div>
+<div class="store-downloads"><h2>Download</h2><p>Cute Birds is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+<div class="legal-links" aria-label="Cute Birds legal information"><strong>Legal</strong><a class="legal-link" href="legal/cute-birds/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/cute-birds/terms.html">Terms &amp; Conditions</a></div>
+</div>
 </section><section class="product-view" data-view="roadroller" id="product-roadroller">
 <div class="product-top gold">
 <button class="back-btn" type="button">← Back to Games &amp; Apps</button>
-<div class="product-head"><div class="product-icon"><div class="fallback">3D</div></div><div><small>3D action • Prototype</small><h1>Road Roller</h1><p>A working mobile 3D prototype driven by device motion sensors.</p></div></div>
+<div class="product-head"><div class="product-icon"><img alt="Road Roller icon" src="assets/images/Road-roller-icon.png"/></div><div><small>3D racing • Released</small><h1>Road Roller</h1><p>A tilt-controlled 3D racer built around floating tracks, time trials and motion-driven handling.</p></div></div>
 </div>
 <div class="product-content">
 <h2>About Road Roller</h2><p class="lead">Road Roller is one of the experimental 3D projects created during the Compass Devs journey. It became a working mobile prototype built around direct, motion-driven interaction and the challenge of translating device movement into a simple playable experience.</p><p>The project remains part of the studio archive as an example of learning through experimentation. Additional original material can be added here if it is recovered.</p>
-<div class="coming">Additional original artwork and screenshots will be added here as the project archive is expanded.</div>
+<h2>Screenshots</h2>
+<div class="gallery">
+<div class="screenshot-slot"><img alt="Road Roller screenshot 1" loading="lazy" src="assets/images/roadroller-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>roadroller-screen-01.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 2" loading="lazy" src="assets/images/roadroller-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>roadroller-screen-02.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 3" loading="lazy" src="assets/images/roadroller-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>roadroller-screen-03.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 4" loading="lazy" src="assets/images/roadroller-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>roadroller-screen-04.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 5" loading="lazy" src="assets/images/roadroller-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>roadroller-screen-05.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 6" loading="lazy" src="assets/images/roadroller-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>roadroller-screen-06.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 7" loading="lazy" src="assets/images/roadroller-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>roadroller-screen-07.png</small></div></div>
+<div class="screenshot-slot"><img alt="Road Roller screenshot 8" loading="lazy" src="assets/images/roadroller-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>roadroller-screen-08.png</small></div></div>
+</div>
+
+<div class="legal-links" aria-label="Road Roller legal information"><strong>Legal</strong><a class="legal-link" href="legal/road-roller/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/road-roller/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="jumpzy" id="product-jumpzy">
 <div class="product-top orange">
 <button class="back-btn" type="button">← Back to Games &amp; Apps</button>
-<div class="product-head"><div class="product-icon"><img alt="Wacky Jump icon" src="assets/images/jumpzy-icon.png"/></div><div><small>Arcade • Prototype</small><h1>Wacky Jump</h1><p>A vertical action prototype with completed mechanics and sample levels.</p></div></div>
+<div class="product-head"><div class="product-icon"><img alt="Wacky Jump icon" src="assets/images/jumpzy-icon.png"/></div><div><small>Arcade • Released</small><h1>Wacky Jump</h1><p>A vertical arcade game with tilt movement, tap jumps, characters, levels and endless play.</p></div></div>
 </div>
 <div class="product-content">
 <h2>About Wacky Jump</h2><p class="lead">Wacky Jump is a colorful vertical action prototype built around launching a character upward through a playful world. The project reached a working state with completed mechanics and sample levels, making it one of the more developed experimental games in the Compass Devs catalogue.</p><p>Its bright artwork and character-driven presentation capture a period when Compass Devs was experimenting with different mobile game styles beyond puzzle games.</p>
 <img alt="Wacky Jump artwork" class="feature-art" src="assets/images/jumpzy-feature.png"/>
-<div class="coming">Additional original artwork and screenshots will be added here as the project archive is expanded.</div>
+<h2>Screenshots</h2>
+<div class="gallery">
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 1" loading="lazy" src="assets/images/wacky-jump-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>wacky-jump-screen-01.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 2" loading="lazy" src="assets/images/wacky-jump-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>wacky-jump-screen-02.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 3" loading="lazy" src="assets/images/wacky-jump-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>wacky-jump-screen-03.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 4" loading="lazy" src="assets/images/wacky-jump-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>wacky-jump-screen-04.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 5" loading="lazy" src="assets/images/wacky-jump-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>wacky-jump-screen-05.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 6" loading="lazy" src="assets/images/wacky-jump-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>wacky-jump-screen-06.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 7" loading="lazy" src="assets/images/wacky-jump-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>wacky-jump-screen-07.png</small></div></div>
+<div class="screenshot-slot"><img alt="Wacky Jump screenshot 8" loading="lazy" src="assets/images/wacky-jump-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>wacky-jump-screen-08.png</small></div></div>
 </div>
-</section><section class="product-view" data-view="tidelive" id="product-tidelive">
+
+<div class="legal-links" aria-label="Wacky Jump legal information"><strong>Legal</strong><a class="legal-link" href="legal/wacky-jump/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/wacky-jump/terms.html">Terms &amp; Conditions</a></div>
+</div>
+</section>
+<section class="product-view" data-view="arrivio" id="product-arrivio">
+<div class="product-top violet">
+<button class="back-btn" type="button">← Back to Games &amp; Apps</button>
+<div class="product-head"><div class="product-icon"><img alt="Arrivio icon" src="assets/images/arrivio-icon.png" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"/><div class="fallback asset-fallback">A</div></div><div><small>Puzzle • In development</small><h1>Arrivio</h1><p>An order-based arrow puzzle where the right sequence matters as much as the destination.</p></div></div>
+</div>
+<div class="product-content">
+<h2>About Arrivio</h2>
+<p class="lead">Arrivio is a strategic arrow puzzle designed around choosing the correct order of actions. Its levels build from simple movement into gates, keys, portals, obstacles and other mechanics that reward planning rather than trial-and-error speed.</p>
+<p>The core release is designed around a substantial free campaign, with room for optional themed expansion packs that introduce distinct mechanics rather than simply adding more of the same levels.</p>
+<div class="features"><span>Order-based puzzles</span><span>Gates &amp; keys</span><span>Portals</span><span>Undo</span><span>Progressive mechanics</span></div>
+<div class="feature-slot"><img alt="Arrivio feature artwork" class="feature-art" src="assets/images/arrivio-feature.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="feature-placeholder">Feature artwork space<br><small>Replace by adding assets/images/arrivio-feature.png</small></div></div>
+<h2>Screenshots</h2>
+<div class="gallery">
+<div class="screenshot-slot"><img alt="Arrivio screenshot 1" loading="lazy" src="assets/images/arrivio-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>arrivio-screen-01.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 2" loading="lazy" src="assets/images/arrivio-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>arrivio-screen-02.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 3" loading="lazy" src="assets/images/arrivio-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>arrivio-screen-03.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 4" loading="lazy" src="assets/images/arrivio-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>arrivio-screen-04.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 5" loading="lazy" src="assets/images/arrivio-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>arrivio-screen-05.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 6" loading="lazy" src="assets/images/arrivio-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>arrivio-screen-06.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 7" loading="lazy" src="assets/images/arrivio-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>arrivio-screen-07.png</small></div></div>
+<div class="screenshot-slot"><img alt="Arrivio screenshot 8" loading="lazy" src="assets/images/arrivio-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>arrivio-screen-08.png</small></div></div>
+</div>
+<div class="future-links">Store links can be added here when the release pages are ready.</div>
+<div class="legal-links" aria-label="Arrivio legal information"><strong>Legal</strong><a class="legal-link" href="legal/arrivio/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/arrivio/terms.html">Terms &amp; Conditions</a></div>
+</div>
+</section>
+
+<section class="product-view" data-view="tiltarium" id="product-tiltarium">
+<div class="product-top slate">
+<button class="back-btn" type="button">← Back to Games &amp; Apps</button>
+<div class="product-head"><div class="product-icon"><img alt="Tiltarium icon" src="assets/images/tiltarium-icon.png" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"/><div class="fallback asset-fallback">T</div></div><div><small>Tilt puzzle • In development</small><h1>Tiltarium</h1><p>A tactile ball-and-board puzzle built around responsive device tilt and physical level design.</p></div></div>
+</div>
+<div class="product-content">
+<h2>About Tiltarium</h2>
+<p class="lead">Tiltarium turns device movement into a physical puzzle experience. The project is built around responsive tilt controls, visible ball rotation and boards with real height changes, ramps, depressions, holes and obstacles that affect how the ball moves.</p>
+<p>The development direction includes a polished Toy Workshop benchmark world followed by themed environments whose mechanics change the way levels are played, including shadow-driven challenges and neon or laser-based boards.</p>
+<div class="features"><span>Responsive tilt controls</span><span>Physical board challenges</span><span>Ramps &amp; height changes</span><span>True holes</span><span>Themed worlds</span></div>
+<div class="feature-slot"><img alt="Tiltarium feature artwork" class="feature-art" src="assets/images/tiltarium-feature.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="feature-placeholder">Feature artwork space<br><small>Replace by adding assets/images/tiltarium-feature.png</small></div></div>
+<h2>Screenshots</h2>
+<div class="gallery">
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 1" loading="lazy" src="assets/images/tiltarium-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>tiltarium-screen-01.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 2" loading="lazy" src="assets/images/tiltarium-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>tiltarium-screen-02.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 3" loading="lazy" src="assets/images/tiltarium-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>tiltarium-screen-03.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 4" loading="lazy" src="assets/images/tiltarium-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>tiltarium-screen-04.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 5" loading="lazy" src="assets/images/tiltarium-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>tiltarium-screen-05.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 6" loading="lazy" src="assets/images/tiltarium-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>tiltarium-screen-06.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 7" loading="lazy" src="assets/images/tiltarium-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>tiltarium-screen-07.png</small></div></div>
+<div class="screenshot-slot"><img alt="Tiltarium screenshot 8" loading="lazy" src="assets/images/tiltarium-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>tiltarium-screen-08.png</small></div></div>
+</div>
+<div class="future-links">Store links can be added here when Tiltarium is ready for release.</div>
+<div class="legal-links" aria-label="Tiltarium legal information"><strong>Legal</strong><a class="legal-link" href="legal/tiltarium/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/tiltarium/terms.html">Terms &amp; Conditions</a></div>
+</div>
+</section>
+<section class="product-view" data-view="tidelive" id="product-tidelive">
 <div class="product-top teal">
 <button class="back-btn" type="button">← Back to Games &amp; Apps</button>
 <div class="product-head"><div class="product-icon"><img alt="TideLive World icon" src="assets/images/tidelive-world-icon.png"/></div><div><small>Marine • Project tool</small><h1>TideLive World</h1><p>Live tide-gauge information and tidal predictions delivered from a backend to mobile devices.</p></div></div>
@@ -482,6 +681,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="TideLive World artwork" class="feature-art" src="assets/images/tidelive-world-feature.png"/>
 <h2>Screenshots</h2><div class="gallery"><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-01.png"/><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-02.png"/><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-03.png"/><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-04.png"/><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-05.png"/><img alt="TideLive World screenshot" loading="lazy" src="assets/images/tidelive-world-screen-06.png"/></div>
 <h2>Videos</h2><div class="videos"><div class="video"><h3>TideLive Frontend Tutorial</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/_btpdyD-QpI" title="TideLive Frontend Tutorial"></iframe></div><div class="video"><h3>TideLive Backend Tutorial</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/M4jfGMnMexg" title="TideLive Backend Tutorial"></iframe></div></div>
+
+<div class="legal-links" aria-label="TideLive World legal information"><strong>Legal</strong><a class="legal-link" href="legal/tidelive-world/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/tidelive-world/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="omnitides" id="product-omnitides">
 <div class="product-top cyan">
@@ -505,6 +706,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="OmniTides screenshot 1" loading="lazy" src="assets/images/omnitides-screen-08.png"/>
 </div>
 <div class="store-downloads"><h2>Download</h2><p>OmniTides is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.omnitides" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+
+<div class="legal-links" aria-label="OmniTides legal information"><strong>Legal</strong><a class="legal-link" href="legal/omnitides/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/omnitides/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="omnitidespro" id="product-omnitidespro">
 <div class="product-top indigo">
@@ -528,6 +731,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="OmniTides Pro screenshot 8" loading="lazy" src="assets/images/omnitides-pro-screen-08.png"/>
 </div>
 <div class="store-downloads"><h2>Download</h2><p>OmniTides Pro is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.omnitidespro" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+
+<div class="legal-links" aria-label="OmniTides Pro legal information"><strong>Legal</strong><a class="legal-link" href="legal/omnitides/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/omnitides/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="chatzap" id="product-chatzap">
 <div class="product-top green">
@@ -547,6 +752,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="ChatZap screenshot" loading="lazy" src="assets/images/chatzap-screen-08.png"/>
 </div>
 <h2>Videos</h2><div class="videos"><div class="video"><h3>ChatZap Promo</h3><p style="padding:20px">ChatZap promo video is included in the full ZIP package.</p></div></div>
+
+<div class="legal-links" aria-label="ChatZap legal information"><strong>Legal</strong><a class="legal-link" href="legal/chatzap/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/chatzap/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section>
 <script>
