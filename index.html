@@ -253,6 +253,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
   padding:8px 4px 20px;
   scroll-snap-type:x mandatory;
 }
+.landscape-gallery img { height:360px; max-width:90vw; }
+
 .gallery img {
   height:520px;
   width:auto;
@@ -413,6 +415,7 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
   .product-top { padding:28px 18px 48px; }
   .product-content { padding:34px 16px 60px; }
   .gallery img { height:430px; }
+  .landscape-gallery img { height:260px; }
   .screenshot-slot { height:430px; flex-basis:210px; }
   .product-head h1 { font-size:44px; }
 }
@@ -432,10 +435,10 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 </section>
 <section class="section" id="portfolio"><div class="eyebrow">Explore • Play • Discover</div><h2>Our Games &amp; Apps</h2><p class="lead">Released products, current rebuilds and selected prototypes from the Compass Devs journey. Each project now uses its real artwork wherever original assets are available.</p><div class="grid"><article class="product-card purple" data-product="tilesquared" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="Tile Squared icon" src="assets/images/tilesquare-icon.png"/></div></div>
-<div class="card-copy"><small>Puzzle • New identity</small><h3>Tile Squared</h3><p>The next evolution of the 2048-inspired project previously released as Mergeify.</p><b>Explore project →</b></div>
+<div class="card-copy"><small>Merge puzzle • Released</small><h3>Tile Squared</h3><p>The next evolution of the 2048-inspired project previously released as Mergeify.</p><b>Explore project →</b></div>
 </article><article class="product-card blue" data-product="rombicapo" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="Rombicapo 3.0 icon" src="assets/images/rombicapo-icon.png"/></div></div>
-<div class="card-copy"><small>Puzzle • Major update</small><h3>Rombicapo 3.0</h3><p>The game that started the Compass Devs journey, rebuilt with a modern visual direction and new features.</p><b>Explore project →</b></div>
+<div class="card-copy"><small>Strategy puzzle • Released</small><h3>Rombicapo 3.0</h3><p>The game that started the Compass Devs journey, rebuilt with a modern visual direction and new features.</p><b>Explore project →</b></div>
 </article><article class="product-card sky" data-product="cutebirds" tabindex="0">
 <div class="card-visual"><div class="icon-wrap"><img alt="Cute Birds icon" src="assets/images/cute-birds-icon.png"/></div></div>
 <div class="card-copy"><small>Match 3 • Released</small><h3>Cute Birds</h3><p>A colourful match-three game from the Compass Devs catalogue.</p><b>Explore project →</b></div>
@@ -522,6 +525,8 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="Tile Squared screenshot 8" loading="lazy" src="assets/images/tilesquared-screen-08.png"/>
 </div>
 
+<div class="store-downloads"><h2>Download</h2><p>Tile Squared is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.evo2048" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+
 <div class="legal-links" aria-label="Tile Squared legal information"><strong>Legal</strong><a class="legal-link" href="legal/tile-squared/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/tile-squared/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="rombicapo" id="product-rombicapo">
@@ -548,8 +553,9 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="Rombicapo screenshot 8" loading="lazy" src="assets/images/rombicapo-screen-08.png"/>
 </div>
 <h2>Videos</h2><div class="videos"><div class="video"><h3>Rombicapo 2.0 Promo</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/6pn0pOi6wvk" title="Rombicapo 2.0 Promo"></iframe></div><div class="video"><h3>Rombicapo 2.0 Gameplay</h3><iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/8LxzAgEfLqY" title="Rombicapo 2.0 Gameplay"></iframe></div></div>
-</div>
-<div class="store-downloads"><h2>Download</h2><p>Rombicapo is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+
+<div class="store-downloads"><h2>Download</h2><p>Rombicapo is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.rombicapo" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+
 <div class="legal-links" aria-label="Rombicapo legal information"><strong>Legal</strong><a class="legal-link" href="legal/rombicapo/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/rombicapo/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section><section class="product-view" data-view="cutebirds" id="product-cutebirds">
@@ -557,12 +563,12 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <button class="back-btn" type="button">← Back to Games &amp; Apps</button>
 <div class="product-head">
 <div class="product-icon"><img alt="Cute Birds icon" src="assets/images/cute-birds-icon.png"/></div>
-<div><small>Game • Previous release</small><h1>Cute Birds</h1>
+<div><small>Match 3 • Released</small><h1>Cute Birds</h1>
 <p>A colorful Match-3 bird puzzle adventure with progressive stages, changing themes and a playful world map.</p></div>
 </div>
 </div>
 <div class="product-content">
-<img alt="Cute Birds feature artwork" class="feature-banner" src="assets/images/cute-birds-feature.jpg"/>
+<img alt="Cute Birds feature artwork" class="feature-banner" src="assets/images/cute-birds-feature-2026.png"/>
 <h2>About Cute Birds</h2>
 <p class="lead">Move through a sequence of themed stages, match the birds and continue across a playful world filled with changing environments and characters.</p>
 <div class="features">
@@ -570,7 +576,7 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <span>Distinct bird characters</span><span>Colorful adventure presentation</span>
 </div>
 <h2>Screenshots</h2>
-<div class="gallery"><img alt="Cute Birds screenshot 1" src="assets/images/cute-birds-screen-01.png"/><img alt="Cute Birds screenshot 2" src="assets/images/cute-birds-screen-02.png"/><img alt="Cute Birds screenshot 3" src="assets/images/cute-birds-screen-03.png"/><img alt="Cute Birds screenshot 4" src="assets/images/cute-birds-screen-04.png"/><img alt="Cute Birds screenshot 5" src="assets/images/cute-birds-screen-05.png"/><img alt="Cute Birds screenshot 6" src="assets/images/cute-birds-screen-06.png"/></div>
+<div class="gallery"><img alt="Cute Birds 2026 screenshot 1" loading="lazy" src="assets/images/cute-birds-2026-screen-01.png"/><img alt="Cute Birds 2026 screenshot 2" loading="lazy" src="assets/images/cute-birds-2026-screen-02.png"/><img alt="Cute Birds 2026 screenshot 3" loading="lazy" src="assets/images/cute-birds-2026-screen-03.png"/><img alt="Cute Birds 2026 screenshot 4" loading="lazy" src="assets/images/cute-birds-2026-screen-04.png"/><img alt="Cute Birds 2026 screenshot 5" loading="lazy" src="assets/images/cute-birds-2026-screen-05.png"/><img alt="Cute Birds screenshot 1" loading="lazy" src="assets/images/cute-birds-screen-01.png"/><img alt="Cute Birds screenshot 2" loading="lazy" src="assets/images/cute-birds-screen-02.png"/><img alt="Cute Birds screenshot 3" loading="lazy" src="assets/images/cute-birds-screen-03.png"/><img alt="Cute Birds screenshot 4" loading="lazy" src="assets/images/cute-birds-screen-04.png"/><img alt="Cute Birds screenshot 5" loading="lazy" src="assets/images/cute-birds-screen-05.png"/><img alt="Cute Birds screenshot 6" loading="lazy" src="assets/images/cute-birds-screen-06.png"/></div>
 <div class="store-downloads"><h2>Download</h2><p>Cute Birds is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.shootthebirds" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
 <div class="legal-links" aria-label="Cute Birds legal information"><strong>Legal</strong><a class="legal-link" href="legal/cute-birds/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/cute-birds/terms.html">Terms &amp; Conditions</a></div>
 </div>
@@ -580,18 +586,22 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <div class="product-head"><div class="product-icon"><img alt="Road Roller icon" src="assets/images/Road-roller-icon.png"/></div><div><small>3D racing • Released</small><h1>Road Roller</h1><p>A tilt-controlled 3D racer built around floating tracks, time trials and motion-driven handling.</p></div></div>
 </div>
 <div class="product-content">
-<h2>About Road Roller</h2><p class="lead">Road Roller is one of the experimental 3D projects created during the Compass Devs journey. It became a working mobile prototype built around direct, motion-driven interaction and the challenge of translating device movement into a simple playable experience.</p><p>The project remains part of the studio archive as an example of learning through experimentation. Additional original material can be added here if it is recovered.</p>
+<img alt="Road Roller feature artwork" class="feature-banner" src="assets/images/roadroller-feature-2026.png"/>
+<h2>About Road Roller</h2><p class="lead">Road Roller is a tilt-controlled 3D ball racer set on floating tracks high above the clouds. Race across 20 levels, master ramps and obstacles, use Nitro, adapt to changing weather and chase faster times against your own ghost.</p><p>Choose tilt or touch controls, collect coins and unlock additional racing-ball designs while improving your best times across four circuits.</p>
+<div class="features"><span>20 levels</span><span>Tilt &amp; touch controls</span><span>Nitro boosts</span><span>Ghost racing</span><span>Dynamic weather</span><span>No ads</span></div>
 <h2>Screenshots</h2>
-<div class="gallery">
-<div class="screenshot-slot"><img alt="Road Roller screenshot 1" loading="lazy" src="assets/images/roadroller-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>roadroller-screen-01.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 2" loading="lazy" src="assets/images/roadroller-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>roadroller-screen-02.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 3" loading="lazy" src="assets/images/roadroller-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>roadroller-screen-03.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 4" loading="lazy" src="assets/images/roadroller-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>roadroller-screen-04.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 5" loading="lazy" src="assets/images/roadroller-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>roadroller-screen-05.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 6" loading="lazy" src="assets/images/roadroller-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>roadroller-screen-06.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 7" loading="lazy" src="assets/images/roadroller-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>roadroller-screen-07.png</small></div></div>
-<div class="screenshot-slot"><img alt="Road Roller screenshot 8" loading="lazy" src="assets/images/roadroller-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>roadroller-screen-08.png</small></div></div>
+<div class="gallery landscape-gallery">
+<img alt="Road Roller screenshot 1" loading="lazy" src="assets/images/roadroller-screen-01.jpg"/>
+<img alt="Road Roller screenshot 2" loading="lazy" src="assets/images/roadroller-screen-02.jpg"/>
+<img alt="Road Roller screenshot 3" loading="lazy" src="assets/images/roadroller-screen-03.jpg"/>
+<img alt="Road Roller screenshot 4" loading="lazy" src="assets/images/roadroller-screen-04.jpg"/>
+<img alt="Road Roller screenshot 5" loading="lazy" src="assets/images/roadroller-screen-05.jpg"/>
+<img alt="Road Roller screenshot 6" loading="lazy" src="assets/images/roadroller-screen-06.jpg"/>
+<img alt="Road Roller screenshot 7" loading="lazy" src="assets/images/roadroller-screen-07.jpg"/>
+<img alt="Road Roller screenshot 8" loading="lazy" src="assets/images/roadroller-screen-08.jpg"/>
 </div>
+
+<div class="store-downloads"><h2>Download</h2><p>Road Roller is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.roadroller" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
 
 <div class="legal-links" aria-label="Road Roller legal information"><strong>Legal</strong><a class="legal-link" href="legal/road-roller/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/road-roller/terms.html">Terms &amp; Conditions</a></div>
 </div>
@@ -601,19 +611,21 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <div class="product-head"><div class="product-icon"><img alt="Wacky Jump icon" src="assets/images/jumpzy-icon.png"/></div><div><small>Arcade • Released</small><h1>Wacky Jump</h1><p>A vertical arcade game with tilt movement, tap jumps, characters, levels and endless play.</p></div></div>
 </div>
 <div class="product-content">
-<h2>About Wacky Jump</h2><p class="lead">Wacky Jump is a colorful vertical action prototype built around launching a character upward through a playful world. The project reached a working state with completed mechanics and sample levels, making it one of the more developed experimental games in the Compass Devs catalogue.</p><p>Its bright artwork and character-driven presentation capture a period when Compass Devs was experimenting with different mobile game styles beyond puzzle games.</p>
+<h2>About Wacky Jump</h2><p class="lead">Wacky Jump is a colorful vertical arcade adventure built around tilt movement, tap-to-jump controls, playful characters, power-ups and increasingly challenging climbs.</p><p>Play through colorful levels or keep climbing in Endless mode while dodging enemies and obstacles, collecting coins and using extra jumps to push higher.</p><div class="features"><span>10 funny characters</span><span>16 colorful levels</span><span>Endless mode</span><span>Power-ups</span><span>Tilt controls</span><span>No ads</span></div>
 <img alt="Wacky Jump artwork" class="feature-art" src="assets/images/jumpzy-feature.png"/>
 <h2>Screenshots</h2>
 <div class="gallery">
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 1" loading="lazy" src="assets/images/wacky-jump-screen-01.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 1<small>wacky-jump-screen-01.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 2" loading="lazy" src="assets/images/wacky-jump-screen-02.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 2<small>wacky-jump-screen-02.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 3" loading="lazy" src="assets/images/wacky-jump-screen-03.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 3<small>wacky-jump-screen-03.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 4" loading="lazy" src="assets/images/wacky-jump-screen-04.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 4<small>wacky-jump-screen-04.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 5" loading="lazy" src="assets/images/wacky-jump-screen-05.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 5<small>wacky-jump-screen-05.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 6" loading="lazy" src="assets/images/wacky-jump-screen-06.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 6<small>wacky-jump-screen-06.png</small></div></div>
-<div class="screenshot-slot"><img alt="Wacky Jump screenshot 7" loading="lazy" src="assets/images/wacky-jump-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>wacky-jump-screen-07.png</small></div></div>
+<img alt="Wacky Jump screenshot 1" loading="lazy" src="assets/images/wacky-jump-screen-01.png"/>
+<img alt="Wacky Jump screenshot 2" loading="lazy" src="assets/images/wacky-jump-screen-02.png"/>
+<img alt="Wacky Jump screenshot 3" loading="lazy" src="assets/images/wacky-jump-screen-03.png"/>
+<img alt="Wacky Jump screenshot 4" loading="lazy" src="assets/images/wacky-jump-screen-04.png"/>
+<img alt="Wacky Jump screenshot 5" loading="lazy" src="assets/images/wacky-jump-screen-05.png"/>
+<img alt="Wacky Jump screenshot 6" loading="lazy" src="assets/images/wacky-jump-screen-06.png"/>
+<img alt="Wacky Jump screenshot 7" loading="lazy" src="assets/images/wacky-jump-screen-07.png"/>
 <div class="screenshot-slot"><img alt="Wacky Jump screenshot 8" loading="lazy" src="assets/images/wacky-jump-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>wacky-jump-screen-08.png</small></div></div>
 </div>
+
+<div class="store-downloads"><h2>Download</h2><p>Wacky Jump is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.jumpzy" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
 
 <div class="legal-links" aria-label="Wacky Jump legal information"><strong>Legal</strong><a class="legal-link" href="legal/wacky-jump/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/wacky-jump/terms.html">Terms &amp; Conditions</a></div>
 </div>
@@ -640,7 +652,7 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <div class="screenshot-slot"><img alt="Arrivio screenshot 7" loading="lazy" src="assets/images/arrivio-screen-07.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 7<small>arrivio-screen-07.png</small></div></div>
 <div class="screenshot-slot"><img alt="Arrivio screenshot 8" loading="lazy" src="assets/images/arrivio-screen-08.png" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="slot-placeholder">Screenshot 8<small>arrivio-screen-08.png</small></div></div>
 </div>
-<div class="future-links">Store links can be added here when the release pages are ready.</div>
+<div class="future-links">Google Play production link will be added when the public release is available.</div>
 <div class="legal-links" aria-label="Arrivio legal information"><strong>Legal</strong><a class="legal-link" href="legal/arrivio/privacy.html">Privacy Policy</a><a class="legal-link" href="legal/arrivio/terms.html">Terms &amp; Conditions</a></div>
 </div>
 </section>
@@ -699,11 +711,11 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 <img alt="OmniTides screenshot 1" loading="lazy" src="assets/images/omnitides-screen-01.png"/>
 <img alt="OmniTides screenshot 2" loading="lazy" src="assets/images/omnitides-screen-02.png"/>
 <img alt="OmniTides screenshot 3" loading="lazy" src="assets/images/omnitides-screen-03.png"/>
-<img alt="OmniTides screenshot 1" loading="lazy" src="assets/images/omnitides-screen-04.png"/>
-<img alt="OmniTides screenshot 2" loading="lazy" src="assets/images/omnitides-screen-05.png"/>
-<img alt="OmniTides screenshot 3" loading="lazy" src="assets/images/omnitides-screen-06.png"/>
-<img alt="OmniTides screenshot 1" loading="lazy" src="assets/images/omnitides-screen-07.png"/>
-<img alt="OmniTides screenshot 1" loading="lazy" src="assets/images/omnitides-screen-08.png"/>
+<img alt="OmniTides screenshot 4" loading="lazy" src="assets/images/omnitides-screen-04.png"/>
+<img alt="OmniTides screenshot 5" loading="lazy" src="assets/images/omnitides-screen-05.png"/>
+<img alt="OmniTides screenshot 6" loading="lazy" src="assets/images/omnitides-screen-06.png"/>
+<img alt="OmniTides screenshot 7" loading="lazy" src="assets/images/omnitides-screen-07.png"/>
+<img alt="OmniTides screenshot 8" loading="lazy" src="assets/images/omnitides-screen-08.png"/>
 </div>
 <div class="store-downloads"><h2>Download</h2><p>OmniTides is currently listed on Google Play.</p><div class="store-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.compassdevs.omnitides" target="_blank" rel="noopener"><span class="mark">▶</span><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
 
