@@ -1,44 +1,34 @@
-COMPASS DEVS WEBSITE — IMAGE / FILE REFERENCE LIST
-========================================================
+COMPASS DEVS — IMAGE AND FILE REFERENCE LIST
+December 21, 2026
 
-HOW TO REPLACE AN IMAGE
------------------------
-1. Go to the location shown below.
-2. Replace the existing file with your new image.
-3. Keep EXACTLY the same filename and extension.
-4. Commit and Push with GitHub Desktop.
-5. GitHub Pages will update automatically after deployment finishes.
-
-IMPORTANT
----------
-The phone test problem was caused by opening HTML locally through Android content://.
-On GitHub Pages these files are served normally over HTTPS from assets/images/.
+Replace an image with another file using exactly the same filename and extension. Commit and push with GitHub Desktop.
 
 CORE WEBSITE
-------------
-Website / header icon:
-  assets/images/compass_icon.png
+  assets/images/compass_icon.png — website icon / favicon
+  assets/images/hero_desktop.jpg — desktop hero
+  assets/images/hero_mobile.jpg — mobile hero
+  assets/images/developer-photo.jpg — developer photo
 
-Browser favicon / Apple touch icon:
-  assets/images/compass_icon.png
+ARRIVIO — games/arrivio/index.html
+  assets/images/arrivio-icon.png
+  assets/images/arrivio-feature.png
+  assets/images/arrivio-screen-01.png
+  assets/images/arrivio-screen-02.png
+  assets/images/arrivio-screen-03.png
+  assets/images/arrivio-screen-04.png
+  assets/images/arrivio-screen-05.png
+  assets/images/arrivio-screen-06.png
+  assets/images/arrivio-screen-07.png
+  assets/images/arrivio-screen-08.png
 
-Desktop hero:
-  assets/images/hero_desktop.jpg
-
-Mobile hero:
-  assets/images/hero_mobile.jpg
-
-About / developer photo:
-  assets/images/developer-photo.jpg
-
-
-CUTE BIRDS
-----------
-App icon:
+CUTEBIRDS — games/cutebirds/index.html
   assets/images/cute-birds-icon.png
-Feature artwork:
-  assets/images/cute-birds-feature.jpg
-Screenshots:
+  assets/images/cute-birds-feature-2026.png
+  assets/images/cute-birds-2026-screen-01.png
+  assets/images/cute-birds-2026-screen-02.png
+  assets/images/cute-birds-2026-screen-03.png
+  assets/images/cute-birds-2026-screen-04.png
+  assets/images/cute-birds-2026-screen-05.png
   assets/images/cute-birds-screen-01.png
   assets/images/cute-birds-screen-02.png
   assets/images/cute-birds-screen-03.png
@@ -46,64 +36,68 @@ Screenshots:
   assets/images/cute-birds-screen-05.png
   assets/images/cute-birds-screen-06.png
 
+ROADROLLER — games/roadroller/index.html
+  assets/images/Road-roller-icon.png
+  assets/images/roadroller-feature-2026.png
+  assets/images/roadroller-screen-01.jpg
+  assets/images/roadroller-screen-02.jpg
+  assets/images/roadroller-screen-03.jpg
+  assets/images/roadroller-screen-04.jpg
+  assets/images/roadroller-screen-05.jpg
+  assets/images/roadroller-screen-06.jpg
+  assets/images/roadroller-screen-07.jpg
+  assets/images/roadroller-screen-08.jpg
 
-JUMPZY
-------
-App icon:
+ROMBICAPO — games/rombicapo/index.html
+  assets/images/rombicapo-icon.png
+  assets/images/rombicapo-feature.png
+  assets/images/rombicapo-screen-01.png
+  assets/images/rombicapo-screen-02.png
+  assets/images/rombicapo-screen-03.png
+  assets/images/rombicapo-screen-04.png
+  assets/images/rombicapo-screen-05.png
+  assets/images/rombicapo-screen-06.png
+  assets/images/rombicapo-screen-07.png
+  assets/images/rombicapo-screen-08.png
+
+TILESQUARED — games/tilesquared/index.html
+  assets/images/tilesquare-icon.png
+  assets/images/tilesquared-feature.png
+  assets/images/tilesquared-screen-01.png
+  assets/images/tilesquared-screen-02.png
+  assets/images/tilesquared-screen-03.png
+  assets/images/tilesquared-screen-04.png
+  assets/images/tilesquared-screen-05.png
+  assets/images/tilesquared-screen-06.png
+  assets/images/tilesquared-screen-07.png
+  assets/images/tilesquared-screen-08.png
+
+TILTARIUM — games/tiltarium/index.html
+  assets/images/tiltarium-icon.png
+  assets/images/tiltarium-feature.png
+  assets/images/tiltarium-screen-01.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-02.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-03.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-04.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-05.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-06.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-07.png (reserved; template inactive until file supplied)
+  assets/images/tiltarium-screen-08.png (reserved; template inactive until file supplied)
+
+WACKYJUMP — games/wackyjump/index.html
   assets/images/jumpzy-icon.png
-Feature artwork:
   assets/images/jumpzy-feature.png
+  assets/images/wacky-jump-screen-01.png
+  assets/images/wacky-jump-screen-02.png
+  assets/images/wacky-jump-screen-03.png
+  assets/images/wacky-jump-screen-04.png
+  assets/images/wacky-jump-screen-05.png
+  assets/images/wacky-jump-screen-06.png
+  assets/images/wacky-jump-screen-07.png
+  assets/images/wacky-jump-screen-08.png (reserved; template inactive until file supplied)
 
-
-TIDELIVE WORLD
---------------
-App icon:
-  assets/images/tidelive-world-icon.png
-Feature artwork:
-  assets/images/tidelive-world-feature.png
-Screenshots:
-  assets/images/tidelive-world-screen-01.png
-  assets/images/tidelive-world-screen-02.png
-  assets/images/tidelive-world-screen-03.png
-  assets/images/tidelive-world-screen-04.png
-  assets/images/tidelive-world-screen-05.png
-  assets/images/tidelive-world-screen-06.png
-
-
-OMNITIDES
----------
-App icon:
-  assets/images/omnitides-icon.png
-Feature artwork:
-  assets/images/omnitides-feature.png
-Screenshots:
-  assets/images/omnitides-screen-01.png
-  assets/images/omnitides-screen-02.png
-  assets/images/omnitides-screen-03.png
-
-
-OMNITIDES PRO
--------------
-App icon:
-  assets/images/omnitides-pro-icon.png
-Feature artwork:
-  assets/images/omnitides-pro-feature.png
-Screenshots:
-  assets/images/omnitides-pro-screen-01.jpg
-  assets/images/omnitides-pro-screen-02.jpg
-  assets/images/omnitides-pro-screen-03.jpg
-  assets/images/omnitides-pro-screen-04.jpg
-  assets/images/omnitides-pro-screen-05.jpg
-  assets/images/omnitides-pro-screen-06.jpg
-  assets/images/omnitides-pro-screen-07.jpg
-  assets/images/omnitides-pro-screen-08.jpg
-
-
-CHATZAP
--------
-App icon:
+CHATZAP — apps/chatzap/index.html
   assets/images/chatzap-icon.png
-Screenshots:
   assets/images/chatzap-screen-01.png
   assets/images/chatzap-screen-02.png
   assets/images/chatzap-screen-03.png
@@ -113,55 +107,66 @@ Screenshots:
   assets/images/chatzap-screen-07.png
   assets/images/chatzap-screen-08.png
 
+OMNITIDES — apps/omnitides/index.html
+  assets/images/omnitides-icon.png
+  assets/images/omnitides-feature.png
+  assets/images/omnitides-screen-01.png
+  assets/images/omnitides-screen-02.png
+  assets/images/omnitides-screen-03.png
+  assets/images/omnitides-screen-04.png
+  assets/images/omnitides-screen-05.png
+  assets/images/omnitides-screen-06.png
+  assets/images/omnitides-screen-07.png
+  assets/images/omnitides-screen-08.png
 
-CURRENT PLACEHOLDER CARDS
--------------------------
-Tile Squared, Rombicapo 3.0 and Road Roller currently use styled HTML/CSS
-placeholder artwork because verified official icon files were not available
-in the latest source package. Their cards can be upgraded later when you
-add the official icon files.
+OMNITIDESPRO — apps/omnitidespro/index.html
+  assets/images/omnitides-pro-icon.png
+  assets/images/omnitides-pro-feature.png
+  assets/images/omnitides-pro-screen-01.png
+  assets/images/omnitides-pro-screen-02.png
+  assets/images/omnitides-pro-screen-03.png
+  assets/images/omnitides-pro-screen-04.png
+  assets/images/omnitides-pro-screen-05.png
+  assets/images/omnitides-pro-screen-06.png
+  assets/images/omnitides-pro-screen-07.png
+  assets/images/omnitides-pro-screen-08.png
 
+PICOSAY — apps/picosay/index.html
+  assets/images/picosay-icon.png
+  assets/images/picosay-feature.png
+  assets/images/picosay-en-screen-01.png
+  assets/images/picosay-en-screen-02.png
+  assets/images/picosay-en-screen-03.png
+  assets/images/picosay-en-screen-04.png
+  assets/images/picosay-en-screen-05.png
+  assets/images/picosay-en-screen-06.png
+  assets/images/picosay-en-screen-07.png
+  assets/images/picosay-en-screen-08.png
+  apps/picosay/it/index.html — Italian product page
+  apps/picosay/pt-br/index.html — Brazilian Portuguese product page
+  assets/images/picosay-it-feature.png
+  assets/images/picosay-pt-br-feature.png
+  assets/images/picosay-it-screen-01.png ... picosay-it-screen-08.png
+  assets/images/picosay-pt-br-screen-01.png ... picosay-pt-br-screen-08.png
+  legal/picosay/privacy.html and terms.html (localized -it-IT and -pt-BR variants included)
 
-MAIN WEBSITE FILE
------------------
-  index.html
+TIDELIVE-WORLD — apps/tidelive-world/index.html
+  assets/images/tidelive-world-icon.png
+  assets/images/tidelive-world-feature.png
+  assets/images/tidelive-world-screen-01.png
+  assets/images/tidelive-world-screen-02.png
+  assets/images/tidelive-world-screen-03.png
+  assets/images/tidelive-world-screen-04.png
+  assets/images/tidelive-world-screen-05.png
+  assets/images/tidelive-world-screen-06.png
 
-Contact email used by the website:
-  compassdevs@gmail.com
+ROAD ROLLER UPDATE
+  Current screenshots may be replaced individually. Keep .jpg extension and existing filenames.
+  For extra expansion screenshots, add new images and update games/roadroller/index.html.
 
+TILTARIUM
+  Screenshots require actual files and activation of the reserved image templates in games/tiltarium/index.html.
 
-NOTE ABOUT CROPPING
--------------------
-If the correct picture is present but is cropped, the image itself may not
-need replacing. The relevant CSS uses object-fit. "contain" shows the whole
-image; "cover" fills the box and can crop the edges.
-
-LEGAL PAGE REFERENCES
----------------------
-legal/privacy.html
-legal/terms.html
-legal/rombicapo/privacy.html
-legal/rombicapo/terms.html
-legal/cute-birds/privacy.html
-legal/cute-birds/terms.html
-legal/omnitides/privacy.html
-legal/omnitides/terms.html
-legal/omnitides-pro/privacy.html
-legal/omnitides-pro/terms.html
-legal/tidelive-world/privacy.html
-legal/tidelive-world/terms.html
-legal/chatzap/privacy.html
-legal/chatzap/terms.html
-
-
-Tile Squared:
-  legal/tile-squared/privacy.html
-  legal/tile-squared/terms.html
-
-Road Roller:
-  legal/road-roller/privacy.html
-  legal/road-roller/terms.html
-
-Jumpzy:
-  legal/jumpzy/privacy.html
-  legal/jumpzy/terms.html
+EXISTING IMAGE ISSUES
+  Some TideLive World and ChatZap images in the original site are damaged; these files were not included or modified in this update.
+  To correct them, replace the original images with verified complete versions.

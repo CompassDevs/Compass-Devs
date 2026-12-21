@@ -424,3 +424,44 @@ footer { background:#06172f; color:#b9c8d9; padding:40px 28px; text-align:center
 .page-intro{padding-top:35px;padding-bottom:0}.page-intro h1{font-size:clamp(28px,4vw,40px);margin:0 0 10px;color:var(--navy);line-height:1.15}.page-intro p{margin:0}.portfolio-heading{scroll-margin-top:100px}#portfolio,#about,#support{scroll-margin-top:100px}.product-content .store-downloads:first-child{margin-top:0;padding-top:0;border:0;margin-bottom:32px}.product-content .store-downloads:first-child h2{margin-top:0}.product-content .store-downloads:first-child .store-badge{width:auto}.related-links{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}.related-links a{padding:10px 15px;border:1px solid #dfe7f1;border-radius:12px;color:#1266aa;font-weight:650;background:#f6f9fc}.related-links a:hover{text-decoration:underline}.breadcrumbs{font-size:14px;color:#65758b;margin-bottom:22px}.breadcrumbs a{text-decoration:underline}.gallery img{flex:none}.gallery.landscape-gallery img{height:360px;max-width:90vw}.gallery .screenshot-slot{flex:0 0 auto;width:auto;height:auto;border:0;box-shadow:none;background:none;overflow:visible}.gallery .screenshot-slot img{height:520px;width:auto;max-width:82vw;object-fit:contain;border-radius:18px;box-shadow:0 12px 30px #071b3920}.status-note{padding:16px 20px;background:#f5f8fb;border-radius:14px;color:#52677f}.screen-note{font-size:15px;color:#65758b;line-height:1.55}.feature-slot{margin:24px 0}.site-footer-links{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:12px}.site-footer-links a{color:#d9ecff;text-decoration:underline}.navlinks a{white-space:nowrap}.page-intro+.section{padding-top:40px}
 @media(max-width:850px){nav{height:auto;min-height:64px;flex-wrap:wrap;padding:9px 14px;gap:8px}.navlinks{display:flex;gap:15px;font-size:13px;flex-wrap:wrap}.navlinks a{padding:4px 0}.product-head h1{font-size:clamp(36px,7vw,60px)}}
 @media(max-width:580px){.navlinks{flex-basis:100%;justify-content:space-between;gap:7px}.gallery.landscape-gallery img{height:260px}.gallery .screenshot-slot img{height:430px}.page-intro{padding-top:28px}.product-content .store-downloads:first-child .store-badge{width:100%}.product-content h2{font-size:26px}}
+
+/* PicoSay: warm, calm feature treatment; scoped to the new project. */
+.picosay-feature {display:grid;grid-template-columns:1.55fr .75fr;align-items:center;gap:32px;margin:32px 0 42px;padding:clamp(24px,4vw,48px);background:#f1f8f6;border:1px solid #d5e8e2;border-radius:24px;color:#23483f;}
+.picosay-feature h3{margin:8px 0 4px;color:#133b35;font-size:clamp(32px,5vw,47px);line-height:1.12}
+.picosay-kicker,.release-kicker{font-size:12px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:#37685b}
+.picosay-feature p{color:#36594e;font-size:17px;line-height:1.65;max-width:660px}
+.picosay-slogan{font-size:clamp(22px,3vw,30px)!important;font-weight:750;margin:8px 0!important}
+.picosay-feature-mark{display:grid;place-content:center;text-align:center;min-height:220px;border-radius:22px;border:1px solid #d2e6df;background:linear-gradient(145deg,#fff,#e3f0e9);color:#20493f;overflow-wrap:anywhere}
+.picosay-feature-mark>span{font-size:clamp(34px,4vw,55px);font-weight:850;letter-spacing:-.05em}
+.picosay-feature-mark>span span{color:#4f8e79}
+.picosay-feature-mark i{font-size:14px;font-style:normal;color:#436b5e;margin-top:8px}
+.picosay-button{display:inline-flex;align-items:center;margin-top:12px;border-radius:12px;padding:13px 20px;background:#245c4d;color:white;font-weight:750;line-height:1.4}
+.picosay-button:hover{background:#193f36}
+.picosay-languages{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;font-size:14px;font-weight:700;color:#285d4f}
+.picosay-languages a,.picosay-text-link{text-decoration:underline;text-underline-offset:3px}
+.product-top.picosay{background:linear-gradient(115deg,#17463e,#316b59);color:#fff}
+.product-top.picosay .product-head small{color:#e0f3eb}
+.product-top.picosay .product-head p{color:#f3fbf7}
+.product-top.picosay .product-head{grid-template-columns:1fr}
+#product-picosay .picosay-languages{margin:0 0 24px;color:#285d4f}
+.picosay-story{margin:28px 0 36px;padding:clamp(22px,4vw,40px);border:1px solid #d5e8e2;background:#f1f8f6;border-radius:20px;color:#23483f}
+.picosay-story h2{color:#254a40;margin:0 0 18px;font-size:clamp(24px,4vw,30px)}
+.picosay-story p{font-size:17px;line-height:1.75;max-width:820px}
+.picosay-story .signature{margin-top:24px;font-weight:750;color:#285d4f}
+.picosay-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 30px}
+.picosay-detail{border:1px solid #dce9e4;border-radius:16px;padding:20px;background:#fff}
+.picosay-detail h3{margin:0 0 8px;font-size:19px;color:#254a40}
+.picosay-detail p{margin:0;line-height:1.65;color:#52675f}
+.release-feature{margin:34px 0;padding:24px;border:1px solid #e5e9ef;border-radius:20px;background:#f7f9fc}
+.release-feature h2{margin:8px 0 14px}
+.release-feature p,.release-feature li{line-height:1.65;color:#53657c}
+.release-feature li{margin:7px 0}
+@media(max-width:760px){.picosay-feature{grid-template-columns:1fr;gap:20px}.picosay-feature-mark{min-height:160px}.picosay-feature-grid{grid-template-columns:1fr}}
+
+/* PicoSay official artwork: preserve its original proportions. */
+.picosay-feature-mark img{width:clamp(128px,19vw,210px);height:auto;object-fit:contain;display:block;margin:auto;border-radius:22%;box-shadow:0 12px 30px #163c3720}
+.product-top.picosay .product-head{grid-template-columns:130px 1fr}
+#product-picosay .product-icon img{object-fit:contain}
+#product-picosay .picosay-art{height:auto;object-fit:contain}
+#product-picosay .gallery img{object-fit:contain}
+@media(max-width:850px){.product-top.picosay .product-head{grid-template-columns:1fr}}
